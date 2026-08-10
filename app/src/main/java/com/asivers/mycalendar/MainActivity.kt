@@ -137,7 +137,14 @@ class MainActivity : ComponentActivity() {
                             else
                                 selectedDateState.value = SelectedDateInfo(LocalDate.now())
                         }
-                        ViewShown.YEAR, ViewShown.DAY -> changeView(viewShownState, ViewShown.MONTH)
+                        ViewShown.YEAR -> {
+                            selectedDateState.value = SelectedDateInfo(
+                                year = selectedDateState.value.yearOnMonthView,
+                                monthValue = selectedDateState.value.monthValue
+                            )
+                            changeView(viewShownState, ViewShown.MONTH)
+                        }
+                        ViewShown.DAY -> changeView(viewShownState, ViewShown.MONTH)
                         ViewShown.SETTINGS -> backToPreviousView(viewShownState)
                     }
                 }
