@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.application") version "9.3.1"
+    id("com.android.application") version "9.3.2"
     id("org.jetbrains.kotlin.plugin.serialization") version "2.4.10"
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.10"
     id("com.google.protobuf") version "0.10.0"
@@ -61,14 +61,14 @@ dependencies {
     implementation("androidx.core:core-ktx:1.19.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.0")
     implementation("androidx.activity:activity-compose:1.13.0")
-    implementation(platform("androidx.compose:compose-bom:2026.06.01"))
+    implementation(platform("androidx.compose:compose-bom:2026.08.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
     implementation("androidx.datastore:datastore:1.2.1")
-    implementation("com.google.protobuf:protobuf-javalite:4.35.1")
+    implementation("com.google.protobuf:protobuf-javalite:4.36.0")
     implementation("androidx.window:window:1.5.1")
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
@@ -86,7 +86,7 @@ java {
 
 protobuf {
     protoc {
-        artifact = "com.google.protobuf:protoc:4.35.1"
+        artifact = "com.google.protobuf:protoc:4.36.0"
     }
     generateProtoTasks {
         all().forEach { task ->
