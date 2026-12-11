@@ -64,6 +64,6 @@ Unit tests: `app/src/test/java/...` (`WeekNumbersUtilsTest`, `NoteInfoTest`, `Ex
 ## Conventions
 
 - `versionCode` and `versionName` are edited only in `app/build.gradle.kts` and must match
-  (currently `20` / `"20"`).
+  (currently `21` / `"21"`).
 - Release artifacts (APK/AAB) do not go into git — keep them outside the repository.
 - Add new strings to all 9 locales in `assets/translations/` (en is the default).
