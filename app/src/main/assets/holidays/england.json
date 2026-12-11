@@ -74,6 +74,59 @@
         "27": { "en": "Christmas Day (Observed)" },
         "28": { "en": "Boxing Day" }
       }
+    },
+    "2028": {
+      "1": {
+        "3": { "en": "New Year's Day (Observed)" }
+      },
+      "4": {
+        "14": { "en": "Good Friday" },
+        "17": { "en": "Easter Monday" }
+      },
+      "5": {
+        "1": { "en": "Early May Bank Holiday" },
+        "29": { "en": "Spring Bank Holiday" }
+      },
+      "8": {
+        "28": { "en": "Summer Bank Holiday" }
+      },
+      "12": {
+        "26": { "en": "Boxing Day" }
+      }
+    },
+    "2029": {
+      "3": {
+        "30": { "en": "Good Friday" }
+      },
+      "4": {
+        "2": { "en": "Easter Monday" }
+      },
+      "5": {
+        "7": { "en": "Early May Bank Holiday" },
+        "28": { "en": "Spring Bank Holiday" }
+      },
+      "8": {
+        "27": { "en": "Summer Bank Holiday" }
+      },
+      "12": {
+        "26": { "en": "Boxing Day" }
+      }
+    },
+    "2030": {
+      "4": {
+        "19": { "en": "Good Friday" },
+        "22": { "en": "Easter Monday" }
+      },
+      "5": {
+        "6": { "en": "Early May Bank Holiday" },
+        "27": { "en": "Spring Bank Holiday" }
+      },
+      "8": {
+        "26": { "en": "Summer Bank Holiday" }
+      },
+      "12": {
+        "26": { "en": "Boxing Day" }
+      }
     }
   }
 }

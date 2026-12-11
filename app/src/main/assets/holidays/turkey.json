@@ -198,108 +198,113 @@
     },
     "2028": {
       "2": {
-        "29": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" }
+        "26": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" }
       },
       "3": {
-        "1": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "2": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+        "27": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "28": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
       },
       "5": {
-        "6": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
-        "7": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
-        "8": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
-        "9": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
-      }
-    },
-    "2029": {
-      "2": {
-        "18": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "19": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "20": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
-      "4": {
-        "25": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
-        "26": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
-        "27": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
-        "28": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
-      }
-    },
-    "2030": {
-      "2": {
-        "8": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "9": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "10": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
-      "4": {
-        "15": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
-        "16": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
-        "17": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
-        "18": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
-      }
-    },
-    "2031": {
-      "1": {
-        "29": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "30": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "31": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
-      "4": {
         "5": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
         "6": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
         "7": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
         "8": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
       }
     },
-    "2032": {
-      "1": {
-        "18": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "19": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "20": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+    "2029": {
+      "2": {
+        "14": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "15": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "16": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
       },
-      "3": {
+      "4": {
         "24": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
         "25": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
         "26": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
         "27": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
       }
     },
-    "2033": {
-      "1": {
-        "7": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "8": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "9": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
-      "3": {
-        "14": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
-        "15": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
-        "16": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
-        "17": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
-      }
-    },
-    "2034": {
-      "12": {
-        "27": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "28": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "29": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
-      "3": {
-        "4": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
-        "5": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
-        "6": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
-        "7": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
-      }
-    },
-    "2035": {
-      "12": {
-        "17": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
-        "18": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
-        "19": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
-      },
+    "2030": {
       "2": {
+        "4": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "5": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "6": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      },
+      "4": {
+        "13": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
+        "14": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
+        "15": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
+        "16": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      }
+    },
+    "2031": {
+      "1": {
+        "24": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "25": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "26": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      },
+      "4": {
+        "2": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
+        "3": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
+        "4": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
+        "5": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      }
+    },
+    "2032": {
+      "1": {
+        "14": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "15": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "16": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      },
+      "3": {
         "22": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
         "23": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
         "24": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
         "25": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      }
+    },
+    "2033": {
+      "1": {
+        "3": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "4": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "5": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      },
+      "3": {
+        "11": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
+        "12": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
+        "13": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
+        "14": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      },
+      "12": {
+        "23": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "24": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "25": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      }
+    },
+    "2034": {
+      "3": {
+        "1": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
+        "2": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
+        "3": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
+        "4": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      },
+      "12": {
+        "12": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "13": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "14": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
+      }
+    },
+    "2035": {
+      "2": {
+        "18": { "en": "Eid al-Adha (Sacrifice Feast) Day 1", "tr": "Kurban Bayramı 1. Gün" },
+        "19": { "en": "Eid al-Adha (Sacrifice Feast) Day 2", "tr": "Kurban Bayramı 2. Gün" },
+        "20": { "en": "Eid al-Adha (Sacrifice Feast) Day 3", "tr": "Kurban Bayramı 3. Gün" },
+        "21": { "en": "Eid al-Adha (Sacrifice Feast) Day 4", "tr": "Kurban Bayramı 4. Gün" }
+      },
+      "12": {
+        "1": { "en": "Eid al-Fitr (Ramadan Feast) Day 1", "tr": "Ramazan Bayramı 1. Gün" },
+        "2": { "en": "Eid al-Fitr (Ramadan Feast) Day 2", "tr": "Ramazan Bayramı 2. Gün" },
+        "3": { "en": "Eid al-Fitr (Ramadan Feast) Day 3", "tr": "Ramazan Bayramı 3. Gün" }
       }
     }
   }
