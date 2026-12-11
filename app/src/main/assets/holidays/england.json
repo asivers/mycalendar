@@ -60,7 +60,8 @@
     },
     "2027": {
       "3": {
-        "26": { "en": "Good Friday" }
+        "26": { "en": "Good Friday" },
+        "29": { "en": "Easter Monday" }
       },
       "5": {
         "3": { "en": "Early May Bank Holiday" },

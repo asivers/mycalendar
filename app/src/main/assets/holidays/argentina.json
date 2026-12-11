@@ -90,8 +90,8 @@
     },
     "2027": {
       "2": {
-        "15": { "en": "Carnival Monday", "es": "Lunes de Carnaval" },
-        "16": { "en": "Carnival Tuesday", "es": "Martes de Carnaval" }
+        "8": { "en": "Carnival Monday", "es": "Lunes de Carnaval" },
+        "9": { "en": "Carnival Tuesday", "es": "Martes de Carnaval" }
       },
       "3": {
         "26": { "en": "Good Friday", "es": "Viernes Santo" }
@@ -99,8 +99,8 @@
       "6": {
         "21": { "en": "Martin Miguel de Güemes Day", "es": "Día Paso a la Inmortalidad del General Martín Miguel de Güemes" }
       },
-      "7": {
-        "19": { "en": "San Martín Day", "es": "Día Paso a la Inmortalidad del General José de San Martín" }
+      "8": {
+        "16": { "en": "San Martín Day", "es": "Día Paso a la Inmortalidad del General José de San Martín" }
       },
       "10": {
         "11": { "en": "Day of Respect for Cultural Diversity", "es": "Día del Respeto a la Diversidad Cultural" }
